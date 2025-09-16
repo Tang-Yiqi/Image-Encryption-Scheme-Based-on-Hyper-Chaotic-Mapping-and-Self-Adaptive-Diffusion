@@ -8,23 +8,23 @@ The image encryption method proposed in this paper primarily includes a new chao
 
 2D-RA function:
 
-![Chaotic Function](pictures/Chaotic Function.png)
+<img src="pictures/Chaotic Function.png" alt="Chaotic Function" style="zoom: 100%;" />
+
 
 Self-Adaptive Diffusion：
+<img src="pictures/Self-Adaptive Diffusion.png" alt="Self-Adaptive Diffusion" style="zoom: 100%;" />
 
-![Self-Adaptive Diffusion](pictures/Self-Adaptive Diffusion.png)
 
 ================================================================
 
 ================================================================
 
 The complete image encryption process:
+<img src="pictures/Encryption Process.png" alt="Encryption Process" style="zoom: 100%;" />
 
-![Encryption Process](pictures/Encryption Process.png)
 
 Example of encryption results:
-
-![Analysis of Encryption Results](pictures/Analysis of Encryption Results.png)
+<img src="pictures/Analysis of Encryption Results.png" alt="Analysis of Encryption Results" style="zoom: 100%;" />
 
 ================================================================
 
@@ -36,4 +36,4 @@ Comparison of metrics between the 2D-RA function and existing chaotic functions:
 
 Comparison of image encryption results with existing image encryption methods:
 
-![ Information Entropy, Correlation Coefficient and NPCR Against Other Benchmark Approaches](pictures/Information Entropy, Correlation Coefficient and NPCR Against Other Benchmark Approaches.png)
+<img src="pictures/Information Entropy, Correlation Coefficient and NPCR Against Other Benchmark Approaches.png" alt="Information Entropy, Correlation Coefficient and NPCR Against Other Benchmark Approaches" style="zoom: 100%;" />
